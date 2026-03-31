@@ -1,0 +1,4 @@
+C:\Users\ALUNO\source\repos\ConsoleApp2\obj\Debug\net10.0\ConsoleApp2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ALUNO\source\repos\ConsoleApp2\obj\Debug\net10.0\ConsoleApp2.AssemblyInfoInputs.cache
+C:\Users\ALUNO\source\repos\ConsoleApp2\obj\Debug\net10.0\ConsoleApp2.AssemblyInfo.cs
+C:\Users\ALUNO\source\repos\ConsoleApp2\obj\Debug\net10.0\ConsoleApp2.csproj.CoreCompileInputs.cache
